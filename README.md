@@ -1,45 +1,48 @@
 # 📊 Power BI Sales Analytics Dashboard
 
-\<p align="center">   \<strong>Interactive 3-Page Sales Analytics Dashboard\</strong>\<br>   Built with Microsoft Power BI | DAX | Data Visualization \</p>
+**An Interactive 3-Page Sales Analytics Dashboard Built Using Microsoft Power BI**
+
+[![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow)](https://powerbi.microsoft.com/)
+![DAX](https://img.shields.io/badge/Analysis-DAX-blue)
+![Dashboard](https://img.shields.io/badge/Pages-3-brightgreen)
 
 ---
 
 ## 📸 Dashboard Preview
 
-### 1️⃣ Sales Overview
+### 1. Sales Overview
 
-This page provides an overview of overall business performance, including sales, orders, profit, quantity, profit margin, category performance, regional sales and monthly trends.
+Analyze overall business performance through sales, orders, profit, quantity, profit margin, category, region, segment and monthly trends.
 
+![Sales Overview Dashboard](./Sales_Overview.png)
 
+### 2. Product Analysis
 
-### 2️⃣ Product Analysis
+Understand product performance, top-selling products, category-wise sales, sub-category profit, discount analysis and product-level details.
 
-This page analyzes product performance, top-selling products, category-wise sales, sub-category profit, discount analysis and product-level details.
+![Product Analysis Dashboard](./Product_Analysis.png)
 
+### 3. Customer & Order Analysis
 
+Analyze customer behavior, order status, salesperson performance, payment methods and city-wise sales.
 
-### 3️⃣ Customer & Order Analysis
-
-This page focuses on customer behavior, order status, salesperson performance, payment methods and city-wise sales analysis.
-
-
+![Customer and Order Analysis Dashboard](./Customer_Order_Analysis.png)
 
 ---
 
 ## 📌 Project Overview
 
-The **Power BI Sales Analytics Dashboard** is an interactive business intelligence project developed using Microsoft Power BI.
+The **Power BI Sales Analytics Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI.
 
-The main objective of this project is to transform raw sales data into meaningful business insights through interactive visualizations, KPI cards, DAX calculations and analytical reports.
+The objective of this project is to transform raw sales data into meaningful business insights through interactive visualizations, KPI cards, DAX calculations and analytical reports.
 
-The dashboard consists of three pages that help analyze sales performance, product performance, customer behavior and order management.
+The dashboard consists of three pages covering sales performance, product performance, customer behavior and order management.
 
-## 📑 Dashboard Pages & Features
+## 📑 Dashboard Features
 
 ### 🔹 Page 1: Sales Overview
 
-**Key Performance Indicators (KPIs):**
-
+**Key Performance Indicators:**
 - Total Sales
 - Total Orders
 - Total Profit
@@ -47,7 +50,6 @@ The dashboard consists of three pages that help analyze sales performance, produ
 - Profit Margin
 
 **Visualizations:**
-
 - Sales by Category
 - Sales Performance by Segment
 - Sales by Region
@@ -56,15 +58,13 @@ The dashboard consists of three pages that help analyze sales performance, produ
 
 ### 🔹 Page 2: Product Analysis
 
-**Key Performance Indicators (KPIs):**
-
+**Key Performance Indicators:**
 - Total Products
 - Total Sales
 - Total Profit
 - Average Discount
 
 **Visualizations:**
-
 - Top 10 Products by Sales
 - Profit by Sub-Category
 - Sales by Category
@@ -73,8 +73,7 @@ The dashboard consists of three pages that help analyze sales performance, produ
 
 ### 🔹 Page 3: Customer & Order Analysis
 
-**Key Performance Indicators (KPIs):**
-
+**Key Performance Indicators:**
 - Total Customers
 - Average Order Value
 - Completed Orders
@@ -82,7 +81,6 @@ The dashboard consists of three pages that help analyze sales performance, produ
 - Cancelled Orders
 
 **Visualizations:**
-
 - Top 10 Customers by Sales
 - Payment Mode Analysis
 - Salesperson Performance
@@ -91,30 +89,29 @@ The dashboard consists of three pages that help analyze sales performance, produ
 
 ---
 
-## 🛠️ Tools & Technologies Used
+## 🛠️ Tools & Technologies
 
-| Tool / Technology   | Purpose                       |
-| ------------------- | ----------------------------- |
-| Microsoft Power BI  | Dashboard Development         |
-| Power Query         | Data Preparation              |
-| DAX                 | Measures and Calculations     |
-| Calculated Columns  | Date Analysis                 |
-| KPI Cards           | Business Performance Tracking |
-| Slicers             | Interactive Filtering         |
-| Bar & Column Charts | Comparative Analysis          |
-| Donut Charts        | Distribution Analysis         |
-| Treemap             | Category Analysis             |
-| Scatter Chart       | Sales vs Profit               |
-| Matrix Visual       | Detailed Product Analysis     |
-| Bookmarks           | Reset Filters                 |
-| Page Navigation     | Interactive Navigation        |
+| Tool / Technology | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard Development |
+| Power Query | Data Preparation |
+| DAX | Measures and Calculations |
+| Calculated Columns | Date Analysis |
+| KPI Cards | Performance Tracking |
+| Slicers | Interactive Filtering |
+| Bar & Column Charts | Comparative Analysis |
+| Donut Charts | Distribution Analysis |
+| Treemap | Category Analysis |
+| Scatter Chart | Sales vs Profit |
+| Matrix Visual | Product Details |
+| Bookmarks | Reset Filters |
+| Page Navigation | Interactive Navigation |
 
 ## 📊 DAX & Data Analysis
 
-The project uses DAX measures and calculated columns to analyze business performance.
+The project uses DAX measures and calculated columns for business analysis.
 
-**Key measures include:**
-
+**Key DAX Measures:**
 - Total Sales
 - Total Profit
 - Total Orders
@@ -128,8 +125,7 @@ The project uses DAX measures and calculated columns to analyze business perform
 - Returned Orders
 - Cancelled Orders
 
-**Date-based calculated columns:**
-
+**Date Calculated Columns:**
 - Year
 - Quarter
 - Month Name
@@ -143,8 +139,8 @@ The project uses DAX measures and calculated columns to analyze business perform
 - Understand customer purchasing behavior.
 - Evaluate salesperson performance.
 - Analyze payment methods and order status.
-- Compare sales performance across different regions and cities.
-- Create an interactive dashboard for better business decision-making.
+- Compare sales across different regions and cities.
+- Support better business decision-making through data visualization.
 
 ## 📈 Key Learnings
 
@@ -152,34 +148,33 @@ Through this project, I gained practical experience in:
 
 - Developing multi-page Power BI dashboards.
 - Writing DAX measures and calculated columns.
-- Creating interactive KPI cards and visualizations.
+- Creating KPI cards and interactive visualizations.
 - Implementing slicers and filters.
 - Using bookmarks and page navigation.
 - Performing sales, product and customer analysis.
-- Presenting business insights through data visualization.
+- Presenting business insights through dashboards.
 
-## 📥 Download Power BI Dashboard
+## 📥 Download Dashboard
 
-You can download the complete Power BI project file here:
+Download the complete Power BI project file:
 
 [⬇️ Download Sales Analytics Dashboard (.pbix)](./Sales_Analytics_Dashboard.pbix)
 
 ## 🙏 Acknowledgement
 
-I would like to express my sincere gratitude to **Skilllected** for providing this learning opportunity.
+Special thanks to **Skilllected** for providing this learning opportunity.
 
-A special thanks to my mentor for the valuable guidance, continuous support and encouragement throughout my learning journey.
+I would also like to express my sincere gratitude to my mentor for the valuable guidance, continuous support and encouragement throughout my learning journey.
 
-This project has been a valuable step in improving my practical skills in Data Analytics and Business Intelligence.
-
-## 👨‍💻 Author
+## 👨‍💻 About Me
 
 **Arman Borkar**
 
 Aspiring Data Analyst | Power BI Learner
 
-🔗 **GitHub Repository:**
-[https://github.com/armanborkar06/Power-BI-Sales-Analytics-Dashboard](https://github.com/armanborkar06/Power-BI-Sales-Analytics-Dashboard)
+**GitHub Repository:**
+
+https://github.com/armanborkar06/Power-BI-Sales-Analytics-Dashboard
 
 ---
 
