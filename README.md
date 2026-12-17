@@ -160,7 +160,7 @@ Download the complete Power BI project file:
 
 [⬇️ Download Sales Analytics Dashboard (.pbix)](./Sales_Analytics_Dashboard.pbix)
 
-## 🙏 Acknowledgement
+##  Acknowledgement
 
 Special thanks to **Skilllected** for providing this learning opportunity.
 
